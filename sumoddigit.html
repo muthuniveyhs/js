@@ -1,0 +1,11 @@
+<script>
+    let sum=0;
+    let n=8912;
+    while(n>0){
+        let rem=n%10;
+        document.write(rem+"<br>")
+        sum=(sum+(rem*rem));
+        n=(parseInt(n/10));
+    }
+    document.write(sum);
+</script>

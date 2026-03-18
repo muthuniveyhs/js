@@ -1,0 +1,19 @@
+<script>
+    var n= (parseInt(prompt("enter the number:")))
+    let sum=0;
+    let product=1;
+    while(n>0){
+        let rem=n%10;
+        sum=sum+rem;
+        document.write(rem+"<br>");
+        product=product*rem;
+        n=(parseInt(n/10));
+    }if(sum==product){
+        document.write("spy");
+    }
+    else(
+        document.write("not spy")
+    )
+
+
+</script>

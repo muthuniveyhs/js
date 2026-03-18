@@ -1,0 +1,26 @@
+<script>
+    var c=0, b=0,f=0;
+
+    for(var i=1;i<=15;i++)
+    {
+    var a=i
+    if(a%5==0 && a%3==0)
+    {
+        c++
+        document.write("buzzfizz <br>")
+    }
+    else if(a%5==0){
+        b++
+        document.write("buzz <br> ")
+    }
+    else if(a%3==0)
+    {
+        f++
+        document.write("fizz <br>")
+    }
+   
+    }
+    document.write(c +"<br>")
+    document.write(b +"<br>")
+    document.write(f+"<br>")
+</script>

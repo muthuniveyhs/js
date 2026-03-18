@@ -1,0 +1,25 @@
+<script>
+    var n=(parseInt(prompt("enter the no:")))
+    var b=n;
+    let sum=0;
+    let product=1;
+    let special;
+    
+    while(n>0){
+        let rem=n%10;
+        sum=sum+rem;
+        product=product*rem;
+        n=parseInt(n/10);
+       
+        special=sum+product;
+    
+
+    }
+    // document.write(special)
+    if(special==b){
+        document.write("special number")
+    }
+    else{
+        document.write("not special number")
+    }
+</script>

@@ -1,0 +1,16 @@
+<script>
+    let n=371;
+    let sum=0;
+    let b=n;
+    while(n>0){
+        let rem=n%10;
+        sum=(sum+(rem*rem*rem));
+        n=(parseInt(n/10));
+
+    }
+    if(sum==b){
+        document.write("armstrongnumber")
+    }else{
+        document.write("not armstrongnumber")
+    }
+</script>

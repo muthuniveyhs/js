@@ -1,0 +1,14 @@
+<script>
+    var sum=0;
+    var pro=1;
+    var n=parseInt(prompt("Enter the number"))
+    while(n>0){
+        rem=n%10;
+        sum=sum+rem;
+        pro=pro*rem;
+
+        n=parseInt(n/10);
+        document.write(sum);
+        document.write(pro);
+    }
+</script>
